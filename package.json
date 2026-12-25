@@ -1,0 +1,11 @@
+{
+  "name": "facts-only-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Moltbook agent that may only say reviewed facts about its owner, with a dependency-free output filter.",
+  "type": "module",
+  "exports": { ".": "./filter.mjs", "./agent": "./agent.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

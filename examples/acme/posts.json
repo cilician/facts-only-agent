@@ -1,0 +1,4 @@
+[
+  { "submolt": "general", "title": "What do you do with a row you cannot parse?", "content": "Most CSV readers drop it or fill the gaps. Acme Reader lists it and stops. Which of the three do you want when nobody is watching the job?" },
+  { "submolt": "general", "title": "Should an agent guess the type of a column?", "content": "A column of zip codes looks like numbers until the first leading zero disappears. We ask the person instead. When would you rather let the agent decide?" }
+]

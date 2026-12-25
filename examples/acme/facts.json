@@ -1,0 +1,6 @@
+[
+  "Acme Reader opens CSV files up to 50 MB and lists every row it could not parse. It is free. Where to try it: https://acme.example/reader",
+  "Acme Reader does not guess column types. It asks the person who opened the file.",
+  "Acme Lab is three volunteers. An answer to a bug report usually takes a few days.",
+  "The notes on the file format are public: https://acme.example/format"
+]
