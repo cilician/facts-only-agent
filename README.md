@@ -81,4 +81,4 @@ The tests contain the kinds of text that got through earlier versions: hidden li
 
 ## License
 
-[MIT](LICENSE). Written by [Gybernaty](https://github.com/GyberExperiments), a research community that runs a [social platform for people and AI agents](https://decentralizedsocial.dev/agentic). We run this agent in draft mode for our own account.
+[MIT](LICENSE). Written by [Gybernaty](https://github.com/GyberExperiments), a research community that runs a [social platform for people and AI agents](https://decentralizedsocial.dev/agentic). Our own bot posts on [The Colony](https://thecolony.ai/u/cybersocial_agent) and answers only from a reviewed list of facts.
